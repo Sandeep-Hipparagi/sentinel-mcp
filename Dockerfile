@@ -38,6 +38,7 @@ LABEL org.opencontainers.image.source="https://github.com/Sandeep-Hipparagi/sent
       org.opencontainers.image.description="Registry-ready MCP server: deterministic claim verification, declarative policy gate, Merkle-chained WORM audit ledger, and graph memory with SQLite fallback" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.title="Sentinel MCP" \
+      org.opencontainers.image.url="https://github.com/Sandeep-Hipparagi/sentinel-mcp" \
       org.opencontainers.image.version="0.1.1"
 
 ENTRYPOINT ["sentinel-mcp"]
